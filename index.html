@@ -127,17 +127,17 @@
   <div class="fixed inset-0 pointer-events-none radial-glow-amber z-0"></div>
 
   <!-- Hero Section -->
-  <main class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+  <main class="relative z-10 pt-8 pb-14 sm:pt-16 sm:pb-24 overflow-hidden">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       
       <!-- Pill Badge -->
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-400 text-xs sm:text-sm font-semibold mb-6 shadow-sm shadow-brand-500/10">
-        <i data-lucide="shield-check" class="w-4 h-4"></i>
+      <div class="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-400 text-[11px] sm:text-sm font-semibold mb-4 sm:mb-6 shadow-sm shadow-brand-500/10">
+        <i data-lucide="shield-check" class="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0"></i>
         <span>100% Drug-Free & Science-Based Coaching</span>
       </div>
 
       <!-- Main Headline -->
-      <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-heading leading-[1.1] mb-6">
+      <h1 class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white font-heading leading-[1.15] mb-4 sm:mb-6">
         NATURAL TRANSFORMATION<br class="hidden sm:inline" />
         <span class="bg-gradient-to-r from-brand-400 via-emerald-300 to-teal-200 bg-clip-text text-transparent">
           COACHING
@@ -145,52 +145,50 @@
       </h1>
 
       <!-- Subtitle -->
-      <p class="max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-slate-300 font-normal leading-relaxed mb-8">
+      <p class="max-w-2xl mx-auto text-sm sm:text-lg md:text-xl text-slate-300 font-normal leading-relaxed mb-6 sm:mb-8">
         No generic diets. No extreme starving. Real, sustainable body transformations with customized workout programming, gram-precise nutrition, and dedicated accountability.
       </p>
 
-      <!-- Trust Badges Bar -->
-      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs sm:text-sm text-slate-400 mb-8">
-        <div class="flex items-center gap-2 bg-dark-850/80 px-3.5 py-2 rounded-lg border border-white/5">
-          <i data-lucide="dumbbell" class="w-4 h-4 text-brand-400"></i>
-          <span>Custom Gym/Home Routine</span>
+      <!-- Trust Badges Grid (2x2 on mobile, flex on desktop) -->
+      <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2 sm:gap-4 lg:gap-8 text-xs sm:text-sm text-slate-400 mb-6 sm:mb-8">
+        <div class="flex items-center gap-2 bg-dark-850/80 px-3 py-2 sm:px-3.5 sm:py-2 rounded-xl border border-white/5 justify-center sm:justify-start">
+          <i data-lucide="dumbbell" class="w-4 h-4 text-brand-400 flex-shrink-0"></i>
+          <span class="truncate">Custom Routine</span>
         </div>
-        <div class="flex items-center gap-2 bg-dark-850/80 px-3.5 py-2 rounded-lg border border-white/5">
-          <i data-lucide="apple" class="w-4 h-4 text-brand-400"></i>
-          <span>Gram-by-Gram Nutrition</span>
+        <div class="flex items-center gap-2 bg-dark-850/80 px-3 py-2 sm:px-3.5 sm:py-2 rounded-xl border border-white/5 justify-center sm:justify-start">
+          <i data-lucide="apple" class="w-4 h-4 text-brand-400 flex-shrink-0"></i>
+          <span class="truncate">Gram Nutrition</span>
         </div>
-        <div class="flex items-center gap-2 bg-dark-850/80 px-3.5 py-2 rounded-lg border border-white/5">
-          <i data-lucide="message-circle" class="w-4 h-4 text-brand-400"></i>
-          <span>WhatsApp Mentorship</span>
+        <div class="flex items-center gap-2 bg-dark-850/80 px-3 py-2 sm:px-3.5 sm:py-2 rounded-xl border border-white/5 justify-center sm:justify-start">
+          <i data-lucide="message-circle" class="w-4 h-4 text-brand-400 flex-shrink-0"></i>
+          <span class="truncate">WhatsApp Mentor</span>
         </div>
-        <div class="flex items-center gap-2 bg-dark-850/80 px-3.5 py-2 rounded-lg border border-white/5">
-          <i data-lucide="line-chart" class="w-4 h-4 text-brand-400"></i>
-          <span>Weekly Biofeedback & Check-in</span>
+        <div class="flex items-center gap-2 bg-dark-850/80 px-3 py-2 sm:px-3.5 sm:py-2 rounded-xl border border-white/5 justify-center sm:justify-start">
+          <i data-lucide="line-chart" class="w-4 h-4 text-brand-400 flex-shrink-0"></i>
+          <span class="truncate">Weekly Check-in</span>
         </div>
       </div>
 
-      <!-- Quick Action Navigation Pill Buttons -->
-      <div class="flex flex-wrap items-center justify-center gap-3 mb-12">
-        <a href="#plans" class="px-4 py-2 rounded-xl bg-dark-850/90 hover:bg-dark-800 border border-white/10 hover:border-brand-500/40 text-xs font-bold text-white transition-all flex items-center gap-1.5 shadow-sm">
-          <i data-lucide="tag" class="w-3.5 h-3.5 text-brand-400"></i> View Coaching Plans
+      <!-- Quick Action Navigation Buttons -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-2.5 sm:gap-3 mb-10 sm:mb-12 w-full max-w-sm sm:max-w-none mx-auto">
+        <a href="#plans" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-dark-850 hover:bg-dark-800 border border-white/10 hover:border-brand-500/40 text-xs sm:text-sm font-bold text-white transition-all flex items-center justify-center gap-2 shadow-sm">
+          <i data-lucide="tag" class="w-4 h-4 text-brand-400"></i> View Coaching Plans
         </a>
-        <a href="#calculators" class="px-4 py-2 rounded-xl bg-dark-850/90 hover:bg-dark-800 border border-white/10 hover:border-fire-500/40 text-xs font-bold text-white transition-all flex items-center gap-1.5 shadow-sm">
-          <i data-lucide="calculator" class="w-3.5 h-3.5 text-fire-400"></i> Check BMI & Body Fat %
+        <a href="#calculators" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-dark-850 hover:bg-dark-800 border border-white/10 hover:border-fire-500/40 text-xs sm:text-sm font-bold text-white transition-all flex items-center justify-center gap-2 shadow-sm">
+          <i data-lucide="calculator" class="w-4 h-4 text-fire-400"></i> Check BMI & Body Fat %
         </a>
       </div>
-
-
 
       <!-- Pricing Billing Toggle (Monthly vs 3-Months) -->
-      <div id="plans" class="pt-4 scroll-mt-24">
-        <div class="flex flex-col items-center justify-center mb-10">
-          <span class="text-xs uppercase tracking-widest text-slate-400 font-semibold mb-3">Choose Your Coaching Horizon</span>
+      <div id="plans" class="pt-2 sm:pt-4 scroll-mt-20 sm:scroll-mt-24">
+        <div class="flex flex-col items-center justify-center mb-8 sm:mb-10">
+          <span class="text-[11px] sm:text-xs uppercase tracking-widest text-slate-400 font-semibold mb-3">Choose Your Coaching Horizon</span>
           
-          <div class="inline-flex items-center p-1.5 rounded-2xl bg-dark-900 border border-white/10 shadow-inner relative">
+          <div class="w-full max-w-xs sm:max-w-none flex sm:inline-flex items-center p-1.5 rounded-2xl bg-dark-900 border border-white/10 shadow-inner relative">
             <button 
               id="toggle-monthly" 
               onclick="setBilling('monthly')" 
-              class="px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 text-white bg-dark-800 shadow-md border border-white/10 flex items-center gap-2"
+              class="flex-1 sm:flex-initial px-4 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-white bg-dark-800 shadow-md border border-white/10 flex items-center justify-center gap-1.5"
             >
               <span>Monthly Plan</span>
             </button>
@@ -198,17 +196,17 @@
             <button 
               id="toggle-quarterly" 
               onclick="setBilling('quarterly')" 
-              class="px-5 sm:px-7 py-2.5 rounded-xl text-sm font-bold transition-all duration-200 text-slate-400 hover:text-white flex items-center gap-2 relative"
+              class="flex-1 sm:flex-initial px-4 sm:px-7 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-slate-400 hover:text-white flex items-center justify-center gap-1.5 relative"
             >
-              <span>3 Months Package</span>
-              <span class="bg-brand-500 text-dark-950 font-black text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
-                Save ~15%
+              <span>3 Months</span>
+              <span class="bg-brand-500 text-dark-950 font-black text-[9px] sm:text-[10px] px-1.5 sm:px-2 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
+                Save 15%
               </span>
             </button>
           </div>
 
-          <p class="text-xs text-slate-400 mt-3 flex items-center gap-1.5">
-            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-400"></i>
+          <p class="text-xs text-slate-400 mt-3 flex items-center gap-1.5 text-center px-4">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-400 flex-shrink-0"></i>
             <span id="billing-subtitle">Monthly rolling coaching with flexible cancellation anytime.</span>
           </p>
         </div>
@@ -569,8 +567,63 @@
             Building lean muscle mass, dropping stubborn body fat, and locking in permanent lifestyle habits requires consistent execution over an uninterrupted 12-week block.
           </p>
 
-          <!-- Pricing Table -->
-          <div class="overflow-x-auto rounded-2xl border border-white/10 bg-dark-900/80 mb-6">
+          <!-- Mobile Cards View (Hidden on Desktop) -->
+          <div class="block md:hidden space-y-3 mb-6">
+            <!-- Starter Mobile Card -->
+            <div class="p-4 rounded-2xl bg-dark-900 border border-white/10 flex items-center justify-between">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  <span class="font-bold text-white text-sm">Starter</span>
+                </div>
+                <div class="text-xs text-slate-400 mt-0.5">₹1,499 / month</div>
+              </div>
+              <div class="text-right">
+                <div class="text-base font-extrabold text-emerald-400">₹3,999</div>
+                <span class="inline-block text-[10px] font-bold bg-emerald-500/10 text-emerald-400 px-1.5 py-0.5 rounded border border-emerald-500/20">
+                  Save ₹498 (11% off)
+                </span>
+              </div>
+            </div>
+
+            <!-- Transformation Mobile Card -->
+            <div class="p-4 rounded-2xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-between relative overflow-hidden">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-fire-400"></span>
+                  <span class="font-bold text-white text-sm">Transformation</span>
+                  <span class="text-[9px] font-black uppercase bg-fire-500/20 text-fire-400 px-1.5 py-0.5 rounded">Popular</span>
+                </div>
+                <div class="text-xs text-slate-400 mt-0.5">₹2,499 / month</div>
+              </div>
+              <div class="text-right">
+                <div class="text-base font-black text-brand-300">₹6,499</div>
+                <span class="inline-block text-[10px] font-bold bg-brand-500/20 text-brand-300 px-1.5 py-0.5 rounded border border-brand-500/30">
+                  Save ₹998 (13% off)
+                </span>
+              </div>
+            </div>
+
+            <!-- Elite Mobile Card -->
+            <div class="p-4 rounded-2xl bg-dark-900 border border-white/10 flex items-center justify-between">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                  <span class="font-bold text-white text-sm">Elite</span>
+                </div>
+                <div class="text-xs text-slate-400 mt-0.5">₹3,999 / month</div>
+              </div>
+              <div class="text-right">
+                <div class="text-base font-extrabold text-amber-400">₹10,499</div>
+                <span class="inline-block text-[10px] font-bold bg-amber-500/10 text-amber-400 px-1.5 py-0.5 rounded border border-amber-500/20">
+                  Save ₹1,498 (13% off)
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Desktop Pricing Table (Hidden on Mobile) -->
+          <div class="hidden md:block overflow-x-auto rounded-2xl border border-white/10 bg-dark-900/80 mb-6">
             <table class="w-full text-left text-sm">
               <thead class="bg-dark-850/90 text-xs uppercase text-slate-400 border-b border-white/10 font-heading">
                 <tr>
@@ -650,11 +703,11 @@
           </p>
 
           <!-- Calculator Switcher Tabs -->
-          <div class="inline-flex items-center p-1.5 rounded-2xl bg-dark-900 border border-white/10 mt-6 shadow-inner">
+          <div class="w-full max-w-xs sm:max-w-none flex sm:inline-flex items-center p-1.5 rounded-2xl bg-dark-900 border border-white/10 mt-6 shadow-inner mx-auto">
             <button 
               id="tab-bmi-btn" 
               onclick="switchCalcTab('bmi')" 
-              class="px-5 sm:px-6 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-white bg-dark-800 shadow-md border border-white/10 flex items-center gap-2"
+              class="flex-1 sm:flex-initial px-4 sm:px-6 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-white bg-dark-800 shadow-md border border-white/10 flex items-center justify-center gap-1.5 sm:gap-2"
             >
               <i data-lucide="activity" class="w-4 h-4 text-brand-400"></i>
               <span>BMI Calculator</span>
@@ -662,16 +715,16 @@
             <button 
               id="tab-bf-btn" 
               onclick="switchCalcTab('bodyfat')" 
-              class="px-5 sm:px-6 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-slate-400 hover:text-white flex items-center gap-2"
+              class="flex-1 sm:flex-initial px-4 sm:px-6 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 text-slate-400 hover:text-white flex items-center justify-center gap-1.5 sm:gap-2"
             >
               <i data-lucide="flame" class="w-4 h-4 text-fire-400"></i>
-              <span>Body Fat % (US Navy)</span>
+              <span>Body Fat %</span>
             </button>
           </div>
         </div>
 
         <!-- ================= CALCULATOR 1: BMI ================= -->
-        <div id="calc-bmi-card" class="card-glass rounded-3xl p-6 sm:p-8 border border-white/10 relative">
+        <div id="calc-bmi-card" class="card-glass rounded-3xl p-5 sm:p-8 border border-white/10 relative">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
             
             <!-- Left Inputs -->
@@ -1096,9 +1149,23 @@
     </div>
   </footer>
 
+  <!-- ================= MOBILE FLOATING STICKY ACTION BAR ================= -->
+  <div class="fixed bottom-0 inset-x-0 z-40 p-2.5 sm:hidden bg-dark-950/90 backdrop-blur-xl border-t border-white/10 shadow-2xl">
+    <div class="flex items-center gap-2 max-w-md mx-auto">
+      <a href="#plans" class="flex-1 py-2.5 px-3 rounded-xl font-bold text-xs bg-dark-850 hover:bg-dark-800 text-white border border-white/10 text-center flex items-center justify-center gap-1.5 transition-all">
+        <i data-lucide="tag" class="w-3.5 h-3.5 text-brand-400"></i>
+        <span>View Plans</span>
+      </a>
+      <button onclick="openEnrollModal('Direct Inquiry')" class="flex-1 py-2.5 px-3 rounded-xl font-extrabold text-xs bg-gradient-to-r from-emerald-500 to-brand-500 hover:from-emerald-400 hover:to-brand-400 text-dark-950 text-center flex items-center justify-center gap-1.5 shadow-md shadow-emerald-500/25 transition-all">
+        <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+        <span>WhatsApp Coach</span>
+      </button>
+    </div>
+  </div>
+
   <!-- ================= ENROLL / WHATSAPP ACTION MODAL ================= -->
-  <div id="enroll-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-200">
-    <div class="bg-dark-900 border border-white/10 rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+  <div id="enroll-modal" class="fixed inset-0 z-50 flex items-center justify-center p-3.5 sm:p-4 bg-black/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-200">
+    <div class="bg-dark-900 border border-white/10 rounded-2xl sm:rounded-3xl max-w-lg w-full max-h-[92vh] overflow-y-auto p-5 sm:p-8 relative shadow-2xl">
       <!-- Close Button -->
       <button onclick="closeEnrollModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white transition-colors">
         <i data-lucide="x" class="w-5 h-5"></i>
